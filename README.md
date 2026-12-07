@@ -1,84 +1,24 @@
+# Jean Mary Onyuro – Portfolio
 
----
+Personal portfolio of **Jean Mary Onyuro**, M.S. Cybersecurity candidate at Grand Valley State University, researching adversarial threats to large language models.
 
-<div align="center">
+**Live site:** https://jeanmonyuroo.github.io
 
-# 🐍 Jean Monyuroo
+## Built with
 
-![Python Developer Badge](https://img.shields.io/badge/Python-Developer-blue?style=for-the-badge&logo=python)
+- Plain HTML, CSS and JavaScript (no frameworks, no build step)
+- Dark, glass-style design with scroll animations that respect *reduced motion* settings
+- Responsive layout for phone, tablet and desktop
 
-```python
-class AboutMe:
-    def __init__(self):
-        self.name = "Jean Monyuroo"
-        self.role = "Software Engineer"
-        self.code = {
-            "languages": ["Python", "JavaScript", "HTML", "CSS"],
-            "frameworks": ["Django", "Flask", "React"],
-            "databases": ["PostgreSQL", "MongoDB"],
-            "tools": ["Git", "Docker", "VS Code"]
-        }
-        
-    def get_status(self):
-        return "Learning and Growing! 🌱"
-```
-</div>
+## Files
 
-## 🚀 Skills & Technologies
+| File | Purpose |
+| --- | --- |
+| `index.html` | All page content (about, research, projects, experience, leadership, contact) |
+| `style.css` | Design and responsive layout |
+| `script.js` | Mobile menu and scroll-reveal animation |
+| `assets/` | Profile photo |
 
-```python
-my_skills = {
-    "Backend": ["Python", "Django", "Flask", "RESTful APIs"],
-    "Frontend": ["HTML", "CSS", "JavaScript", "React"],
-    "Database": ["PostgreSQL", "MongoDB"],
-    "DevOps": ["Git", "Docker", "CI/CD"],
-    "Tools": ["VS Code", "PyCharm", "Postman"]
-}
-```
+## Editing
 
-## 📊 GitHub Stats
-
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=JEANMONYUROO&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=JEANMONYUROO&theme=tokyonight" alt="GitHub Streak"/>
-</div>
-
-## 🌟 Featured Projects
-
-```python
-class Projects:
-    def __init__(self):
-        self.current_projects = {
-            "Project Alpha": "🚀 Python-based web application",
-            "Project Beta": "📊 Data analysis toolkit",
-            "Project Gamma": "🤖 Machine learning model"
-        }
-```
-
-## 🤝 Connect With Me
-
-```python
-def contact_info():
-    return {
-        "LinkedIn": "your-linkedin-url",
-        "Twitter": "your-twitter-url",
-        "Email": "your.email@domain.com"
-    }
-```
-
-<div align="center">
-    <a href="your-linkedin-url">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-    </a>
-    <a href="your-twitter-url">
-        <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-    </a>
-</div>
-
----
-
-<div align="center">
-    
-![Profile Views](https://komarev.com/ghpvc/?username=JEANMONYUROO&color=blueviolet)
-
-</div>
+Open `index.html`, change the text inside the relevant section (each one is marked with a comment such as `<!-- PROJECTS -->`), commit, and GitHub Pages republishes the site within a minute or two.
